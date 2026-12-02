@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="visualizations/banner.svg" alt="Animated project banner" width="100%"/>
-</p>
+https://github.com/user-attachments/assets/79f551fc-83c1-4537-bc7c-3beceb887598
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=800&lines=Turning+2M+messy+transactions+into+decisions;Testing+the+brief+against+the+data;Recommendations+in+rupees" alt="Typing animation"/>
